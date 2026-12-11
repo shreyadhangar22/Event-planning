@@ -1,0 +1,315 @@
+
+/* ===================================
+   DREAM VENUE - EXECUTION PAGE
+=================================== */
+
+
+/* HERO SECTION */
+
+.execution-hero {
+    min-height: 480px;
+    padding: 90px 8%;
+
+    display: flex;
+    align-items: center;
+
+    background: linear-gradient(120deg, #173c30, #416b52);
+
+    color: white;
+}
+
+.execution-hero-content {
+    max-width: 750px;
+}
+
+.execution-tag,
+.execution-small-title {
+    color: #c99e50;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.execution-hero h1 {
+    font-family: Georgia, serif;
+    font-size: 48px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.execution-hero-content > p:not(.execution-tag) {
+    max-width: 600px;
+    font-size: 17px;
+    margin-bottom: 28px;
+}
+
+.execution-btn {
+    display: inline-block;
+    background: #e8c77b;
+    color: #173c30;
+
+    padding: 14px 28px;
+
+    text-decoration: none;
+    font-weight: bold;
+
+    border-radius: 4px;
+    transition: 0.3s;
+}
+
+.execution-btn:hover {
+    background: white;
+    transform: translateY(-4px);
+}
+
+
+/* INTRODUCTION */
+
+.execution-intro {
+    max-width: 850px;
+    margin: auto;
+    text-align: center;
+}
+
+.execution-intro h2 {
+    font-family: Georgia, serif;
+    font-size: 36px;
+    color: #173c30;
+    margin-bottom: 18px;
+}
+
+.execution-intro > p:last-child {
+    color: #666;
+    font-size: 16px;
+}
+
+
+/* PROCESS SECTION */
+
+.execution-process {
+    background: #eeeade;
+}
+
+.execution-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.execution-heading h2 {
+    font-family: Georgia, serif;
+    font-size: 36px;
+    color: #173c30;
+    margin-bottom: 10px;
+}
+
+.execution-heading > p:last-child {
+    color: #666;
+}
+
+
+/* PROCESS GRID */
+
+.process-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.process-card {
+    background: white;
+    padding: 30px;
+    border-radius: 8px;
+
+    position: relative;
+    overflow: hidden;
+
+    transition: 0.3s;
+}
+
+.process-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.process-number {
+    position: absolute;
+    right: 20px;
+    top: 10px;
+
+    font-size: 42px;
+    font-family: Georgia, serif;
+
+    color: #eeeade;
+}
+
+.process-icon {
+    font-size: 32px;
+    color: #bd9143;
+    margin-bottom: 15px;
+}
+
+.process-card h3 {
+    color: #173c30;
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+.process-card p {
+    color: #666;
+    font-size: 14px;
+}
+
+
+/* TEAMWORK SECTION */
+
+.execution-teamwork {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    align-items: center;
+}
+
+.teamwork-content h2 {
+    font-family: Georgia, serif;
+    font-size: 35px;
+    color: #173c30;
+    margin-bottom: 18px;
+}
+
+.teamwork-content > p:last-child {
+    color: #666;
+}
+
+.teamwork-points {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.teamwork-item {
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+
+    background: white;
+    padding: 20px;
+    border-radius: 6px;
+}
+
+.teamwork-item span {
+    font-size: 25px;
+    color: #bd9143;
+    font-family: Georgia, serif;
+}
+
+.teamwork-item h3 {
+    color: #173c30;
+    margin-bottom: 5px;
+}
+
+.teamwork-item p {
+    color: #666;
+    font-size: 14px;
+}
+
+
+/* IMPORTANT ELEMENTS */
+
+.execution-elements {
+    background: #eeeade;
+}
+
+.elements-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.element-card {
+    background: white;
+    padding: 25px;
+    border-radius: 6px;
+    border-bottom: 3px solid #c99e50;
+}
+
+.element-card h3 {
+    color: #173c30;
+    font-size: 18px;
+    margin-bottom: 12px;
+}
+
+.element-card p {
+    color: #666;
+    font-size: 14px;
+}
+
+
+/* ENDING SECTION */
+
+.execution-ending {
+    background: #173c30;
+    color: white;
+    text-align: center;
+}
+
+.execution-ending h2 {
+    font-family: Georgia, serif;
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.execution-ending > p:not(.execution-small-title) {
+    max-width: 650px;
+    margin: 0 auto 25px;
+    color: #e4e4e4;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 900px) {
+
+    .process-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .elements-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 768px) {
+
+    .execution-hero h1 {
+        font-size: 35px;
+    }
+
+    .execution-intro h2,
+    .execution-heading h2 {
+        font-size: 29px;
+    }
+
+    .execution-teamwork {
+        grid-template-columns: 1fr;
+    }
+
+    .execution-ending h2 {
+        font-size: 29px;
+    }
+
+}
+
+@media (max-width: 550px) {
+
+    .process-grid,
+    .elements-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .execution-hero {
+        padding: 65px 8%;
+    }
+
+}
