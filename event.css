@@ -310,3 +310,18 @@
     }
 
 }
+
+.main-event{
+    display:flex;
+    justify-content: space-between;
+}
+
+.sec-eve{
+    display: flex;
+        justify-content: space-between;
+
+}
+
+.main{
+    border: 2px slid black;
+}
